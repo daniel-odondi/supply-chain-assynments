@@ -1,0 +1,432 @@
+
+/* AboutYou.css */
+
+/* Page background */
+.about-you-page {
+  min-height: 100vh;
+  padding: 30px 24px 60px;
+  background: #f5f8f1;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main two-column layout */
+.profile-layout {
+  max-width: 970px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.profile-row {
+  --bs-gutter-x: 22px;
+  align-items: flex-start;
+}
+
+/* Left sidebar */
+.profile-sidebar-column {
+  padding-top: 0;
+}
+
+.profile-sidebar {
+  background: #ffffff;
+  border-radius: 13px;
+  padding: 20px 15px 17px;
+  min-height: 495px;
+  box-shadow: 0 1px 8px rgba(25, 40, 20, 0.025);
+}
+
+.sidebar-title {
+  font-size: 15px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin: 0 0 5px;
+  letter-spacing: -0.35px;
+}
+
+.sidebar-description {
+  font-size: 10.5px;
+  color: #777777;
+  line-height: 1.55;
+  margin: 0 0 13px;
+}
+
+.profile-progress {
+  height: 4px;
+  border-radius: 10px;
+  background-color: #e8e9e5;
+  margin-bottom: 8px;
+}
+
+.profile-progress .progress-bar {
+  background-color: #91c83e;
+  border-radius: 10px;
+}
+
+.progress-label {
+  color: #777777;
+  font-size: 10px;
+  margin: 0 0 10px;
+}
+
+/* Setup steps */
+.setup-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.setup-step {
+  width: 100%;
+  min-height: 41px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  text-align: left;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  padding: 7px 7px;
+  color: #242424;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.setup-step.active {
+  background: #eef7e1;
+}
+
+.setup-step:not(.active):hover {
+  background: #f7f9f4;
+}
+
+.step-number {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f5f5f3;
+  color: #777777;
+  font-size: 10px;
+  margin-top: 1px;
+}
+
+.active-step-dot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #111111;
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.step-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.step-name {
+  font-size: 11.5px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.step-status {
+  font-size: 10px;
+  color: #818181;
+  line-height: 1.3;
+}
+
+.setup-step.active .step-name {
+  font-weight: 700;
+}
+
+.setup-step.active .step-status {
+  color: #555555;
+}
+
+/* Main form card */
+.profile-form-column {
+  min-width: 0;
+}
+
+.about-you-card {
+  width: 100%;
+  min-height: 670px;
+  background: #ffffff;
+  border-radius: 13px;
+  padding: 30px 29px 29px;
+  box-shadow: 0 1px 10px rgba(25, 40, 20, 0.025);
+}
+
+/* Form heading */
+.form-header {
+  margin-bottom: 24px;
+}
+
+.form-step-label {
+  display: block;
+  color: #71884c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.form-header h1 {
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -1.1px;
+  line-height: 1.15;
+  margin: 0 0 7px;
+  color: #111111;
+}
+
+.form-subtitle {
+  font-size: 12px;
+  color: #777777;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* Photo upload */
+.photo-section {
+  margin: 0 0 20px;
+}
+
+.photo-upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  cursor: pointer;
+}
+
+.camera-circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  border-radius: 50%;
+  background: #f7f9f4;
+  color: #6c7564;
+}
+
+.photo-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.photo-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #65794c;
+}
+
+.photo-description {
+  font-size: 10px;
+  color: #898989;
+}
+
+.photo-preview {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #e5e9df;
+}
+
+/* Two-column form grid */
+.form-grid {
+  --bs-gutter-x: 14px;
+  --bs-gutter-y: 18px;
+}
+
+.field-group {
+  margin: 0;
+}
+
+.field-group .form-label {
+  display: block;
+  color: #222222;
+  font-size: 10.5px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Input fields */
+.field-group .form-control,
+.field-group .form-select {
+  height: 39px;
+  min-height: 39px;
+  width: 100%;
+  border: 1px solid #eeeeeb;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #6d6d6d;
+  font-size: 11.5px;
+  font-weight: 400;
+  padding: 0 11px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.025);
+  outline: none;
+}
+
+.field-group .form-control::placeholder {
+  color: #858585;
+  opacity: 1;
+}
+
+.field-group .form-control:focus,
+.field-group .form-select:focus {
+  border-color: #9acb54;
+  box-shadow: 0 0 0 2px rgba(145, 200, 62, 0.12);
+}
+
+.field-group .form-select {
+  padding-right: 32px;
+  cursor: pointer;
+}
+
+.field-group input[type="date"] {
+  color: #777777;
+}
+
+/* Remove default browser date icon prominence */
+.field-group input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+/* Bottom button */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 43px;
+}
+
+.save-continue-btn {
+  min-height: 38px;
+  padding: 0 18px;
+  border: 1px solid #8bc535;
+  border-radius: 6px;
+  background-color: #91c83e;
+  color: #18210e;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(100, 150, 40, 0.12);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.save-continue-btn:hover,
+.save-continue-btn:focus-visible {
+  background-color: #80b92d;
+  border-color: #80b92d;
+  color: #18210e;
+}
+
+.save-continue-btn:active {
+  background-color: #73a827 !important;
+  border-color: #73a827 !important;
+  color: #18210e !important;
+}
+
+.save-message {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #648d31;
+  font-size: 11px;
+}
+
+/* Tablet and smaller desktop screens */
+@media (max-width: 991.98px) {
+  .about-you-page {
+    padding: 22px 18px 40px;
+  }
+
+  .profile-layout {
+    max-width: 760px;
+  }
+
+  .profile-sidebar {
+    min-height: auto;
+    margin-bottom: 20px;
+  }
+
+  .about-you-card {
+    min-height: auto;
+    padding: 27px 24px;
+  }
+
+  .setup-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .setup-step {
+    min-height: 43px;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 575.98px) {
+  .about-you-page {
+    padding: 12px 10px 24px;
+  }
+
+  .profile-row {
+    --bs-gutter-x: 0;
+  }
+
+  .profile-sidebar {
+    padding: 17px 13px;
+    margin-bottom: 12px;
+  }
+
+  .setup-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-you-card {
+    padding: 23px 17px;
+    border-radius: 10px;
+  }
+
+  .form-header h1 {
+    font-size: 27px;
+  }
+
+  .form-subtitle {
+    font-size: 11px;
+  }
+
+  .form-grid {
+    --bs-gutter-x: 0;
+    --bs-gutter-y: 15px;
+  }
+
+  .form-actions {
+    margin-top: 27px;
+  }
+
+  .save-continue-btn {
+    width: 100%;
+  }
+}
